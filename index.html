@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hitham Elbasheir</title>
+<meta name="description" content="Hitham Elbasheir, software engineer for Android and mobile in Dubai. A Material You portfolio you can use like a phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,75..125,300..900&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..600,0..1,0&display=swap">
+<script>
+/* Material You colour schemes, generated offline with Google's material-color-utilities
+   (SchemeFidelity) from each wallpaper's seed colour. Regenerate with gen.mjs. */
+const SCHEMES={"khartoum":{"light":{"primary":"#7a5900","on-primary":"#ffffff","primary-container":"#f2bd4b","on-primary-container":"#6a4d00","secondary":"#715b30","on-secondary":"#ffffff","secondary-container":"#fadca5","on-secondary-container":"#765f33","tertiary":"#00658f","on-tertiary":"#ffffff","tertiary-container":"#82cdff","on-tertiary-container":"#00577c","surface":"#fff8f2","on-surface":"#1f1b13","on-surface-variant":"#4f4635","surface-container-lowest":"#ffffff","surface-container-low":"#fdf2e5","surface-container":"#f7ecdf","surface-container-high":"#f1e7da","surface-container-highest":"#ebe1d4","outline":"#817663","outline-variant":"#d3c5af","inverse-surface":"#353027","inverse-on-surface":"#faefe2","inverse-primary":"#f4be4c","w1":"#8a6400","w2":"#75c1f2","w3":"#ffd88c","w4":"#998051","w5":"#715b30","w6":"#6b4d00","w7":"#ebe1d4","w8":"#402d00"},"dark":{"primary":"#ffdd9d","on-primary":"#402d00","primary-container":"#f2bd4b","on-primary-container":"#6a4d00","secondary":"#e0c38e","on-secondary":"#3f2e06","secondary-container":"#58441a","on-secondary-container":"#cdb17e","tertiary":"#c4e5ff","on-tertiary":"#00344c","tertiary-container":"#82cdff","on-tertiary-container":"#00577c","surface":"#17130b","on-surface":"#ebe1d4","on-surface-variant":"#d3c5af","surface-container-lowest":"#120e07","surface-container-low":"#1f1b13","surface-container":"#241f17","surface-container-high":"#2e2921","surface-container-highest":"#39342b","outline":"#9b8f7c","outline-variant":"#4f4635","inverse-surface":"#ebe1d4","inverse-on-surface":"#353027","inverse-primary":"#7a5900","w1":"#5c4200","w2":"#00658f","w3":"#f4be4c","w4":"#644f25","w5":"#4b3910","w6":"#4e3800","w7":"#b3aa9e","w8":"#332300"}},"nile":{"light":{"primary":"#00516d","on-primary":"#ffffff","primary-container":"#1b6a8a","on-primary-container":"#bae6ff","secondary":"#4a626f","on-secondary":"#ffffff","secondary-container":"#cae3f3","on-secondary-container":"#4e6673","tertiary":"#6e4100","on-tertiary":"#ffffff","tertiary-container":"#8a5818","on-tertiary-container":"#ffd9b4","surface":"#f8f9fc","on-surface":"#191c1e","on-surface-variant":"#40484d","surface-container-lowest":"#ffffff","surface-container-low":"#f2f4f6","surface-container":"#eceef1","surface-container-high":"#e6e8eb","surface-container-highest":"#e1e3e5","outline":"#70787e","outline-variant":"#bfc8ce","inverse-surface":"#2e3133","inverse-on-surface":"#eff1f4","inverse-primary":"#8ccff3","w1":"#277292","w2":"#ecac65","w3":"#b4e3ff","w4":"#6f8796","w5":"#4a626f","w6":"#005977","w7":"#e1e3e5","w8":"#003548"},"dark":{"primary":"#8ccff3","on-primary":"#003548","primary-container":"#1b6a8a","on-primary-container":"#bae6ff","secondary":"#b1cada","on-secondary":"#1b3340","secondary-container":"#324a57","on-secondary-container":"#a0b9c8","tertiary":"#fbba71","on-tertiary":"#482900","tertiary-container":"#8a5818","on-tertiary-container":"#ffd9b4","surface":"#101416","on-surface":"#e1e3e5","on-surface-variant":"#bfc8ce","surface-container-lowest":"#0b0f11","surface-container-low":"#191c1e","surface-container":"#1d2022","surface-container-high":"#272a2d","surface-container-highest":"#323537","outline":"#8a9298","outline-variant":"#40484d","inverse-surface":"#e1e3e5","inverse-on-surface":"#2e3133","inverse-primary":"#136685","w1":"#004d67","w2":"#855313","w3":"#8ccff3","w4":"#3e5663","w5":"#273e4b","w6":"#004057","w7":"#a9abae","w8":"#002939"}},"clay":{"light":{"primary":"#95250e","on-primary":"#ffffff","primary-container":"#b63d24","on-primary-container":"#ffdfd8","secondary":"#8d4d3f","on-secondary":"#ffffff","secondary-container":"#ffac9a","on-secondary-container":"#7a3e30","tertiary":"#005478","on-tertiary":"#ffffff","tertiary-container":"#006e9b","on-tertiary-container":"#cfeaff","surface":"#fff8f6","on-surface":"#251916","on-surface-variant":"#58413c","surface-container-lowest":"#ffffff","surface-container-low":"#fff0ee","surface-container":"#ffe9e5","surface-container-high":"#fbe3de","surface-container-highest":"#f5ddd8","outline":"#8c716b","outline-variant":"#e0bfb8","inverse-surface":"#3b2d2a","inverse-on-surface":"#ffede9","inverse-primary":"#ffb4a4","w1":"#bb4128","w2":"#74c1f2","w3":"#ffd3ca","w4":"#b97161","w5":"#8d4d3f","w6":"#9a2912","w7":"#f5ddd8","w8":"#640d00"},"dark":{"primary":"#ffb4a4","on-primary":"#640d00","primary-container":"#b63d24","on-primary-container":"#ffdfd8","secondary":"#ffb4a4","on-secondary":"#542015","secondary-container":"#73382b","on-secondary-container":"#f5a492","tertiary":"#85cfff","on-tertiary":"#00344c","tertiary-container":"#006e9b","on-tertiary-container":"#cfeaff","surface":"#1c110e","on-surface":"#f5ddd8","on-surface-variant":"#e0bfb8","surface-container-lowest":"#160b09","surface-container-low":"#251916","surface-container":"#291d1a","surface-container-high":"#342724","surface-container-highest":"#40312e","outline":"#a78a84","outline-variant":"#58413c","inverse-surface":"#f5ddd8","inverse-on-surface":"#3b2d2a","inverse-primary":"#ab351d","w1":"#891d06","w2":"#00658f","w3":"#ffb4a4","w4":"#7e4134","w5":"#622b1f","w6":"#781200","w7":"#bca7a2","w8":"#500900"}},"garden":{"light":{"primary":"#376424","on-primary":"#ffffff","primary-container":"#4f7d3a","on-primary-container":"#e7ffd6","secondary":"#516445","on-secondary":"#ffffff","secondary-container":"#d0e7c0","on-secondary-container":"#556849","tertiary":"#88406a","on-tertiary":"#ffffff","tertiary-container":"#a55883","on-tertiary-container":"#fff5f7","surface":"#f9faf1","on-surface":"#191c17","on-surface-variant":"#42493d","surface-container-lowest":"#ffffff","surface-container-low":"#f3f4eb","surface-container":"#edefe6","surface-container-high":"#e7e9e0","surface-container-highest":"#e2e3da","outline":"#72796c","outline-variant":"#c2c9b9","inverse-surface":"#2e312b","inverse-on-surface":"#f0f2e8","inverse-primary":"#a1d487","w1":"#487634","w2":"#f69dcc","w3":"#b7eb9b","w4":"#758a69","w5":"#516445","w6":"#315d1e","w7":"#e2e3da","w8":"#0f3900"},"dark":{"primary":"#a1d487","on-primary":"#0f3900","primary-container":"#4f7d3a","on-primary-container":"#e7ffd6","secondary":"#b7cda8","on-secondary":"#23351b","secondary-container":"#394c2f","on-secondary-container":"#a6bc97","tertiary":"#ffafd8","on-tertiary":"#57173f","tertiary-container":"#a55883","on-tertiary-container":"#fff5f7","surface":"#11140f","on-surface":"#e2e3da","on-surface-variant":"#c2c9b9","surface-container-lowest":"#0c0f0a","surface-container-low":"#191c17","surface-container":"#1e201b","surface-container-high":"#282b25","surface-container-highest":"#333630","outline":"#8c9385","outline-variant":"#42493d","inverse-surface":"#e2e3da","inverse-on-surface":"#2e312b","inverse-primary":"#3c6929","w1":"#255012","w2":"#8f456f","w3":"#a1d487","w4":"#45583a","w5":"#2e4025","w6":"#194407","w7":"#aaaca4","w8":"#0a2d00"}}};
+const WALLS={khartoum:'Khartoum',nile:'Blue Nile',clay:'Clay',garden:'Garden'};
+let WALL='khartoum';try{const s=localStorage.getItem('wall');if(s&&SCHEMES[s])WALL=s}catch(e){}
+function paint(w){
+  if(w&&SCHEMES[w])WALL=w;const k=WALL;
+  const t=document.documentElement.dataset.theme,dark=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+  const r=document.documentElement.style,c=SCHEMES[k][dark?'dark':'light'];
+  for(const n in c)r.setProperty('--md-'+n,c[n]);
+  document.documentElement.style.colorScheme=dark?'dark':'light';
+  return k;
+}
+paint();
+</script>
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:76px}
+body{background:var(--md-surface);color:var(--md-on-surface);font:400 16px/1.5 "Roboto Flex",Roboto,system-ui,sans-serif;font-variation-settings:"opsz" 16;overflow-x:clip;transition:background .3s}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--md-primary);outline-offset:2px;border-radius:12px}
+.ms{font-family:"Material Symbols Rounded";font-weight:normal;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;direction:ltr;-webkit-font-smoothing:antialiased;font-variation-settings:"FILL" 0,"wght" 400,"opsz" 24;flex:none}
+.fill{font-variation-settings:"FILL" 1,"wght" 400,"opsz" 24}
+
+/* type scale */
+.d{font-size:clamp(40px,5.2vw,60px);line-height:1.04;font-weight:650;letter-spacing:-.025em;font-variation-settings:"opsz" 96,"wdth" 92;margin:0 0 18px;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;font-weight:600;letter-spacing:-.015em;font-variation-settings:"opsz" 60,"wdth" 95;margin:0 0 12px;text-wrap:balance}
+h3{font-size:22px;line-height:1.25;font-weight:600;margin:0;font-variation-settings:"opsz" 24}
+.lede{font-size:18px;max-width:58ch;margin:0 0 32px;color:var(--md-on-surface-variant)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:99px;font-weight:600;font-size:15px;letter-spacing:.01em;text-decoration:none;transition:box-shadow .2s,background .2s;position:relative;overflow:hidden}
+.btn .ms{font-size:20px;margin-left:-6px}
+.btn::after{content:"";position:absolute;inset:0;background:currentColor;opacity:0;transition:opacity .15s}
+.btn:hover::after{opacity:.08}.btn:active::after{opacity:.12}
+.filled{background:var(--md-primary);color:var(--md-on-primary)}
+.filled:hover{box-shadow:0 1px 3px #0004}
+.tonal{background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+.outlined{border:1px solid var(--md-outline);color:var(--md-primary)}
+.text{color:var(--md-primary);padding:0 14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* top app bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--md-surface-container);transition:background .3s}
+.bar>div{max-width:1200px;margin:auto;padding:8px 20px;display:flex;align-items:center;gap:12px;min-height:64px}
+.bar b{font-size:20px;font-weight:600;margin-right:auto;font-variation-settings:"opsz" 22}
+.bar nav{display:flex;gap:2px}
+.bar nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;font-weight:550;font-size:15px;text-decoration:none;color:var(--md-on-surface-variant)}
+.bar nav a:hover{background:color-mix(in srgb,var(--md-on-surface) 8%,transparent)}
+
+/* hero */
+.hero{background:var(--md-primary-container);color:var(--md-on-primary-container);transition:background .3s}
+.hero>div{max-width:1200px;margin:auto;padding:40px 20px 56px;display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:clamp(32px,7vw,100px);align-items:center}
+#note p{max-width:56ch;margin:0 0 14px;font-size:17px}
+#note ul{margin:0 0 18px;padding-left:20px;max-width:56ch}#note li{margin-bottom:7px}
+#note .fine{max-width:56ch;font-size:14px;opacity:.85;margin:4px 0 0}
+#note .row{margin:22px 0 0}
+.hero .filled{background:var(--md-on-primary-container);color:var(--md-primary-container)}
+.hero .tonal{background:color-mix(in srgb,var(--md-on-primary-container) 12%,transparent);color:var(--md-on-primary-container)}
+.hero .outlined{border-color:var(--md-on-primary-container);color:var(--md-on-primary-container)}
+.me{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.me img{width:80px;height:80px;border-radius:50%;flex:none;object-fit:cover}
+.me span{font-weight:600;font-size:17px;line-height:1.3}.me small{display:block;font-weight:450;font-size:15px;opacity:.85}
+.big{display:flex;align-items:center;gap:18px;text-align:left;margin:24px 0 0}
+.big strong{flex:none;font-size:clamp(64px,8vw,104px);line-height:.92;letter-spacing:-.05em;font-weight:750;font-variation-settings:"opsz" 144,"wdth" 85}
+.big span{font-weight:550;font-size:16px;line-height:1.35;max-width:22ch}.big u{text-underline-offset:3px}
+
+/* phone */
+.phone{position:relative;width:100%;max-width:390px;height:min(800px,calc(100vh - 110px));min-height:660px;margin:auto;background:#121212;border-radius:52px;padding:10px;box-shadow:inset 0 0 0 2px #3a3a3a,0 24px 48px -20px #0008}
+.phone::after{content:"";position:absolute;right:-3px;top:170px;width:4px;height:74px;border-radius:3px;background:#2a2a2a}
+.screen{position:relative;height:100%;border-radius:43px;overflow:hidden;background:var(--md-surface);isolation:isolate;color:var(--md-on-surface)}
+.wall{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.sbar{position:absolute;inset:0 0 auto;height:40px;display:flex;justify-content:space-between;align-items:center;padding:6px 28px 0;font-size:14px;font-weight:600;color:#fff;z-index:9;pointer-events:none}
+.sbar.on{color:var(--md-on-surface)}
+.sbar i{display:flex;gap:4px}.sbar .ms{font-size:17px}
+.cam{position:absolute;top:13px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#000;z-index:10}
+.pill{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:190px;height:28px;z-index:10}
+.pill::before{content:"";position:absolute;left:40px;right:40px;bottom:9px;height:4px;border-radius:9px;background:#fff}
+.pill.on::before{background:var(--md-on-surface)}
+
+.home{position:absolute;inset:0;color:#fff;padding:68px 22px 38px;display:flex;flex-direction:column}
+.glance{font-size:15px;font-weight:550;text-shadow:0 1px 3px #0006}
+.clock{font-size:84px;line-height:.95;font-weight:400;letter-spacing:-.03em;font-variation-settings:"opsz" 144,"wdth" 75;text-shadow:0 1px 4px #0005}
+.wid{display:flex;align-items:center;gap:14px;width:100%;margin-top:22px;padding:14px 16px;border-radius:28px;background:var(--md-surface-container-high);color:var(--md-on-surface);text-align:left;line-height:1.25}
+.wid img{width:48px;height:48px;border-radius:14px;flex:none}
+.wid b{display:block;font-size:21px;font-weight:650;letter-spacing:-.01em}.wid small{font-size:13.5px;color:var(--md-on-surface-variant)}
+.grid{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 4px}
+.ico{display:grid;justify-items:center;gap:7px;font-size:12.5px;font-weight:550;color:#fff;text-shadow:0 1px 3px #000a;padding:2px 0}
+.ico b{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--md-primary-container);color:var(--md-on-primary-container);font-weight:400;text-shadow:none;transition:border-radius .25s}
+.ico:hover b{border-radius:18px}
+.ico b .ms{font-size:28px}
+.ico:nth-child(4n+2) b{background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+.ico:nth-child(4n+3) b{background:var(--md-tertiary-container);color:var(--md-on-tertiary-container)}
+.search{display:flex;align-items:center;gap:10px;margin-top:22px;height:52px;border-radius:99px;background:var(--md-surface-container-high);color:var(--md-on-surface-variant);padding:0 18px;font-size:15px;text-align:left}
+.search b{color:var(--md-primary);font-weight:600}
+
+.app{position:absolute;inset:0;background:var(--md-surface);display:none;flex-direction:column;padding-top:40px}
+.app.on{display:flex;animation:open .28s cubic-bezier(.2,0,0,1)}
+@keyframes open{from{transform:scale(.9);opacity:0;border-radius:60px}}
+.atop{display:flex;align-items:center;gap:6px;padding:4px 8px;min-height:56px}
+.atop button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.atop button:hover{background:color-mix(in srgb,var(--md-on-surface) 8%,transparent)}
+.atop span{font-size:20px;font-weight:550}
+.body{flex:1;overflow-y:auto;padding:4px 18px 44px;overscroll-behavior:contain}
+.app p{margin:0 0 12px;font-size:14.5px}
+.mute{color:var(--md-on-surface-variant)}
+.card{background:var(--md-surface-container-high);border-radius:24px;padding:16px;margin-bottom:12px}
+.wide{width:100%;justify-content:center}
+
+/* phone: wallet */
+.dots{display:flex;justify-content:center;gap:18px;margin:22px 0}
+.dots i{width:14px;height:14px;border-radius:50%;background:var(--md-surface-container-highest);transition:background .15s}
+.dots i.f{background:var(--md-primary)}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-9px)}50%{transform:translateX(8px)}75%{transform:translateX(-5px)}}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:280px;margin:auto}
+.keys button{height:62px;border-radius:31px;background:var(--md-surface-container-high);font-size:24px;font-weight:450;transition:border-radius .15s,background .15s}
+.keys button:active{border-radius:16px;background:var(--md-primary-container)}
+.keys .t{background:none;display:grid;place-items:center}
+.log{font:12px/1.5 ui-monospace,Menlo,monospace;background:var(--md-surface-container-highest);color:var(--md-on-surface-variant);border-radius:16px;padding:12px;margin:12px 0;overflow-wrap:anywhere}
+.balc{background:var(--md-primary-container);color:var(--md-on-primary-container);border-radius:28px;padding:18px 20px;margin-bottom:14px}
+.balc small{font-size:13.5px;opacity:.85}.bal{font-size:40px;font-weight:650;letter-spacing:-.02em;line-height:1.1}
+.packet{display:block;position:relative;width:170px;height:206px;margin:6px auto 10px;border-radius:22px;background:#c3341f;overflow:hidden;color:#ffe4a3;box-shadow:0 10px 18px -8px #0008}
+.packet::before{content:"";position:absolute;left:-30px;right:-30px;top:-104px;height:190px;border-radius:50%;background:#dc4a30;border-bottom:3px solid #f2bd4b;transition:transform .5s}
+.packet .seal{position:absolute;left:50%;top:62px;width:54px;height:54px;margin-left:-27px;border-radius:50%;background:#f2bd4b;color:#8c2413;display:grid;place-items:center;font-weight:700;font-size:14px;transition:transform .5s}
+.packet .in{position:absolute;inset:auto 0 22px;font-weight:700;font-size:16px}
+.packet.open::before{transform:translateY(-80px)}.packet.open .seal{transform:translateY(-48px) rotate(360deg)}.packet.open .in{font-size:28px;bottom:56px}
+.list{background:var(--md-surface-container-low);border-radius:24px;overflow:hidden;margin:6px 0 14px}
+.li{display:flex;gap:14px;align-items:flex-start;padding:13px 16px}
+.li+.li{border-top:1px solid var(--md-outline-variant)}
+.li .ms{color:var(--md-primary);margin-top:1px}
+.li b{display:block;font-size:15px;font-weight:600;line-height:1.3}.li span{font-size:13.5px;color:var(--md-on-surface-variant);line-height:1.4}
+a.li{text-decoration:none}
+.sec{font-size:14px;font-weight:600;color:var(--md-primary);margin:18px 4px 8px}
+.store{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.store img{width:64px;height:64px;border-radius:16px;flex:none;background:var(--md-surface-container-highest)}
+.store b{display:block;font-size:19px;line-height:1.2}.store span{font-size:13.5px;color:var(--md-primary);font-weight:600}
+.pics{display:flex;gap:10px;overflow-x:auto;margin:14px -18px;padding:0 18px;scroll-snap-type:x proximity;scroll-padding:18px}
+.pics img{height:280px;width:auto;min-width:126px;border-radius:16px;background:var(--md-surface-container-highest);scroll-snap-align:start;flex:none}
+.stats{display:grid;grid-template-columns:1fr 1.25fr 1fr;margin:16px 0;text-align:center}
+.stats div{padding:0 6px;font-size:12.5px;color:var(--md-on-surface-variant)}.stats div+div{border-left:1px solid var(--md-outline-variant)}
+.stats b{display:block;font-size:17px;color:var(--md-on-surface);line-height:1.5}.stats .hot b{font-size:29px;line-height:1;letter-spacing:-.03em;color:var(--md-primary);margin-bottom:3px}
+
+/* phone: chat */
+.msgs{flex:1;overflow-y:auto;padding:8px 14px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:84%;padding:10px 14px;border-radius:20px;font-size:14.5px;line-height:1.45;background:var(--md-surface-container-high);align-self:flex-start;border-bottom-left-radius:6px}
+.m.me{align-self:flex-end;background:var(--md-primary);color:var(--md-on-primary);border-radius:20px 20px 6px 20px}
+.chips{padding:10px 14px 40px;display:flex;flex-wrap:wrap;gap:8px;background:var(--md-surface-container)}
+.chips button{min-height:40px;padding:6px 14px;border-radius:10px;border:1px solid var(--md-outline-variant);font-size:13.5px;font-weight:550;text-align:left;color:var(--md-on-surface-variant)}
+
+/* phone: tracker */
+.shot{position:relative;flex:1;margin-bottom:26px;overflow:hidden;background:#f3f5f9}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.shot img.nav{top:auto;bottom:0;height:auto;aspect-ratio:824/160;object-position:bottom}
+.tabs{position:absolute;inset:auto 0 0;height:74px;display:grid;grid-template-columns:repeat(4,1fr)}
+.into{position:absolute;inset:0 0 74px;width:100%}
+#tracker{padding-top:40px;background:#f3f5f9}
+
+/* phone: speed */
+.lane{margin:12px 0 18px}
+.lane b{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600;gap:8px}.lane b span{color:var(--md-primary)}
+.tr{height:12px;border-radius:6px;background:var(--md-surface-container-highest);margin-top:7px;overflow:hidden}
+.tr i{display:block;height:100%;border-radius:6px;background:var(--md-outline);width:var(--w);transform-origin:left}
+.tr.a i{background:var(--md-primary)}
+.go .tr i{animation:run calc(var(--n)*22ms) cubic-bezier(.2,0,0,1)}
+@keyframes run{from{transform:scaleX(0)}}
+
+/* phone: style */
+.walls{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:8px 0 16px}
+.walls button{border-radius:24px;overflow:hidden;background:var(--md-surface-container-high);padding:8px 8px 10px;text-align:left;font-weight:600;font-size:14px;border:3px solid transparent}
+.walls button[aria-pressed=true]{border-color:var(--md-primary)}
+.walls svg{width:100%;height:auto;border-radius:16px;display:block;margin-bottom:8px}
+.sw{display:flex;gap:6px;margin:10px 0 0}.sw i{width:26px;height:26px;border-radius:50%}
+
+/* phone: about */
+.aboutme{width:104px;height:104px;border-radius:50%;margin:0 0 12px;object-fit:cover}
+.app h4{font-size:26px;font-weight:600;line-height:1.15;margin:0 0 6px}
+.tl .li .ms{color:var(--md-tertiary)}
+
+/* page sections */
+.band{padding:clamp(56px,7vw,96px) 20px}
+.band>div{max-width:1200px;margin:auto}
+#work{background:var(--md-surface)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.wk{display:flex;flex-direction:column;background:var(--md-surface-container-low);border-radius:28px;padding:10px 10px 22px;transition:opacity .2s,background .3s}
+.wk>*:not(.pic){margin-left:14px;margin-right:14px}
+.pic{height:200px;border-radius:20px;overflow:hidden;position:relative;margin-bottom:18px;background:var(--md-primary-container)}
+.pic img.app-ico{width:72px;height:72px;border-radius:18px;position:absolute;left:20px;top:20px}
+.pic strong{position:absolute;right:20px;bottom:10px;font-size:62px;font-weight:750;letter-spacing:-.05em;line-height:1;font-variation-settings:"opsz" 144,"wdth" 85;color:var(--md-on-primary-container)}
+.pic.g{background:#01734f}.pic.g strong{color:#fff}
+.pic.w{background:var(--md-tertiary-container)}
+.pic.w .pk{position:absolute;right:26px;bottom:-30px;width:116px;height:150px;border-radius:16px;background:#c3341f;overflow:hidden;transform:rotate(-8deg)}
+.pic.w .pk::before{content:"";position:absolute;left:-20px;right:-20px;top:-80px;height:140px;border-radius:50%;background:#dc4a30;border-bottom:3px solid #f2bd4b}
+.pic.w .pk::after{content:"";position:absolute;left:50%;top:44px;width:34px;height:34px;margin-left:-17px;border-radius:50%;background:#f2bd4b}
+.pic.t{background:#dfe8f6}
+.pic.t img{position:absolute;left:50%;top:24px;width:156px;margin-left:-78px;border-radius:20px 20px 0 0;box-shadow:0 0 0 7px #1d3a5c}
+.pic.s{background:var(--md-secondary-container);display:grid;place-items:center}
+.pic .bars{width:70%;display:grid;gap:12px}.pic .bars i{display:block;height:16px;border-radius:8px;background:color-mix(in srgb,var(--md-on-secondary-container) 30%,transparent)}.pic .bars i+i{background:var(--md-on-secondary-container);width:13%}
+.wk .meta{font-size:14px;color:var(--md-on-surface-variant);margin:4px 0 12px}
+.wk p{margin:0 0 12px;font-size:15.5px}
+.why{display:flex;gap:10px;font-size:14.5px;background:var(--md-surface-container-high);border-radius:16px;padding:12px 14px;color:var(--md-on-surface-variant)}
+.why .ms{color:var(--md-primary);font-size:20px}
+.state{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:4px 12px;border-radius:8px;background:var(--md-tertiary-container);color:var(--md-on-tertiary-container);margin-bottom:10px}
+.state .ms{font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 16px}
+.tags span{font-size:12.5px;font-weight:550;padding:4px 10px;border-radius:8px;border:1px solid var(--md-outline-variant);color:var(--md-on-surface-variant)}
+.wk .row{margin-top:auto}
+.dim{opacity:.3}
+#stack{background:var(--md-surface-container)}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:32px 34px}
+.groups h3{font-size:16px;margin:0 0 12px;color:var(--md-primary)}
+.chipset{display:flex;flex-wrap:wrap;gap:8px}
+.chipset button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--md-outline-variant);font-weight:550;font-size:14.5px;color:var(--md-on-surface-variant);transition:background .15s}
+.chipset button .ms{font-size:18px;display:none}
+.chipset button[aria-pressed=true]{background:var(--md-secondary-container);color:var(--md-on-secondary-container);border-color:transparent;padding-left:10px}
+.chipset button[aria-pressed=true] .ms{display:inline-block}
+#used{min-height:30px;margin:30px 0 0;font-weight:550;color:var(--md-on-surface-variant)}
+#used button{color:var(--md-primary);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+#projects{background:var(--md-surface)}
+.plist{background:var(--md-surface-container-low);border-radius:28px;overflow:hidden}
+.pr{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 18px;align-items:start;padding:20px 24px;transition:opacity .2s}
+.pr+.pr{border-top:1px solid var(--md-outline-variant)}
+.pr .yr{font-size:22px;font-weight:650;color:var(--md-primary);line-height:1.2;font-variation-settings:"opsz" 30,"wdth" 85}
+.pr p{margin:4px 0 0;font-size:15px;color:var(--md-on-surface-variant);max-width:64ch}
+.pr a{font-weight:600;font-size:14px;color:var(--md-primary)}
+.st{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:13px;font-weight:600;padding:5px 12px;border-radius:8px;border:1px solid var(--md-outline-variant);color:var(--md-on-surface-variant)}
+.st .ms{font-size:16px}
+.pr.now{background:var(--md-primary-container);color:var(--md-on-primary-container)}
+.pr.now .yr,.pr.now p,.pr.now a{color:inherit}.pr.now .st{background:var(--md-on-primary-container);color:var(--md-primary-container);border-color:transparent}
+#career{background:var(--md-surface-container-low)}
+.line{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.line div{background:var(--md-surface);border-radius:24px;padding:20px}
+.line em{display:inline-block;font-style:normal;font-size:13px;font-weight:600;padding:3px 10px;border-radius:8px;background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+.line b{display:block;font-size:18px;line-height:1.3;margin:12px 0 4px}.line span{font-size:14.5px;color:var(--md-on-surface-variant)}
+#hello{background:var(--md-surface)}
+.cta{background:var(--md-primary);color:var(--md-on-primary);border-radius:36px;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.cta h2{margin:0 0 6px}.cta p{margin:0;font-size:17px;opacity:.9}
+.cta .filled{background:var(--md-on-primary);color:var(--md-primary)}
+.cta .outlined{border-color:var(--md-on-primary);color:var(--md-on-primary)}
+footer{padding:28px 20px 100px;text-align:center;font-size:14px;color:var(--md-on-surface-variant)}
+.fab{position:fixed;right:20px;bottom:20px;z-index:30;display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 20px 0 16px;border-radius:16px;background:var(--md-tertiary-container);color:var(--md-on-tertiary-container);font-weight:600;text-decoration:none;box-shadow:0 4px 8px 3px #0002,0 1px 3px #0003;transition:transform .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab.away{transform:translateY(140%);opacity:0;pointer-events:none}
+[hidden]{display:none!important}
+.gl{display:flex;justify-content:space-between;align-items:center}
+.gl button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;background:#0003}
+.wids{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.wd{display:grid;gap:2px;padding:14px;border-radius:26px;background:var(--md-surface-container-high);color:var(--md-on-surface);text-align:left;line-height:1.2}
+.wd img{width:34px;height:34px;border-radius:10px;margin-bottom:6px}
+.wd b{font-size:26px;font-weight:700;letter-spacing:-.02em;font-variation-settings:"opsz" 40,"wdth" 90}
+.wd small{font-size:12.5px;color:var(--md-on-surface-variant)}
+.bigs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:26px 0 0;max-width:600px}
+.bigs .big{margin:0;flex-direction:column;align-items:flex-start;gap:6px}
+.bigs .big strong{font-size:clamp(52px,6.4vw,84px)}
+.bigs .big span{max-width:24ch;font-size:15.5px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.kpis div{background:var(--md-primary-container);color:var(--md-on-primary-container);border-radius:18px;padding:12px 10px;font-size:12px;line-height:1.3}
+.kpis b{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em;margin-bottom:4px;font-variation-settings:"opsz" 30,"wdth" 85}
+.kpis div:nth-child(2){background:var(--md-secondary-container);color:var(--md-on-secondary-container)}
+.kpis div:nth-child(3){background:var(--md-tertiary-container);color:var(--md-on-tertiary-container)}
+button.li{width:100%;text-align:left}
+.role{font-size:13.5px;color:var(--md-on-surface-variant);margin:0 0 4px}
+@media(max-width:480px){.bigs{grid-template-columns:minmax(0,1fr)}}
+
+@media(max-width:860px){
+ .hero>div{grid-template-columns:minmax(0,1fr);padding:28px 16px 48px;gap:28px}
+ .phone{height:760px}
+ #note{order:2}body.start #note{order:0}
+ .bar nav{display:none}
+ .pr{grid-template-columns:minmax(0,1fr);padding:18px 20px}.pr .st{justify-self:start}
+ .fab span{display:none}.fab{padding:0 16px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="start">
+<header class="bar"><div><b>Hitham Elbasheir</b>
+ <nav aria-label="Sections"><a href="#work">Work</a><a href="#stack">Stack</a><a href="#projects">Side projects</a><a href="#hello">Contact</a></nav>
+ <a class="btn tonal" href="cv/Hitham_Elbasheir_CV.pdf" download><span class="ms">download</span>CV</a>
+</div></header>
+
+<main class="hero"><div>
+<section id="note" aria-live="polite"></section>
+
+<div class="phone">
+ <div class="screen">
+  <svg class="wall" id="wall" viewBox="0 0 368 778" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="sbar" id="sbar"><span id="t1"></span><i><span class="ms fill">signal_cellular_alt</span><span class="ms fill">wifi</span><span class="ms fill">battery_full</span></i></div><div class="cam"></div>
+
+  <div class="home">
+   <div class="gl"><div class="glance" id="d"></div><button data-go="style" aria-label="Wallpaper and style"><span class="ms">palette</span></button></div><div class="clock" id="t2"></div>
+   <div class="wids"><button class="wd" data-go="gochat"><img src="https://play-lh.googleusercontent.com/6i4x94BZrqpFk5752a2A2fxZ9WTnYMQNLnCS_pLMA2X3S49-iViZgeERT12BUJxDnnVkC6JqvcpkbphlVQIRoN0=w240-h480" alt="" referrerpolicy="no-referrer"><b>10M+</b><small>GoChat downloads</small></button><button class="wd" data-go="tokenb"><img src="https://play-lh.googleusercontent.com/HxsDKykSi9lluifI9SHQ0h4sSo-Na2Rzd52Ns-316bBWvOFZoZ_8EV48oADl6UMKgeEF4qZdWK_tK4m20t5n=w240-h480" alt="" referrerpolicy="no-referrer"><b>30→60+</b><small>TokenB security score</small></button></div>
+   <div class="grid" id="grid"></div>
+   <button class="search" data-cal><span class="ms">event</span><span><b>Want to talk?</b> Book 15 minutes</span></button>
+  </div>
+
+  <section class="app" id="wallet"><div class="atop"><button data-go="home" aria-label="Back"><span class="ms">arrow_back</span></button><span>PIN lock</span></div><div class="body" id="wbody"></div></section>
+
+  <section class="app" id="gochat"><div class="atop"><button data-go="home" aria-label="Back"><span class="ms">arrow_back</span></button><span>GoChat</span></div><div class="body">
+   <div class="store"><img src="https://play-lh.googleusercontent.com/6i4x94BZrqpFk5752a2A2fxZ9WTnYMQNLnCS_pLMA2X3S49-iViZgeERT12BUJxDnnVkC6JqvcpkbphlVQIRoN0=w240-h480" alt="GoChat icon" referrerpolicy="no-referrer"><div><b>GoChat Messenger: Video Calls</b><span>etisalat UAE</span></div></div>
+   <div class="stats"><div><b>4.7 ★</b>105K reviews</div><div class="hot"><b>10M+</b>Downloads</div><div><b>Free</b>Contains ads</div></div>
+   <a class="btn filled wide" href="https://play.google.com/store/apps/details?id=net.gochat.app" target="_blank" rel="noopener"><span class="ms">shop</span>View on Google Play</a>
+   <div class="pics" id="gpics" tabindex="0" role="region" aria-label="GoChat store screenshots"></div>
+   <div class="sec">What I built in it</div>
+   <div class="list" id="glist"></div>
+   <p class="mute" style="font-size:13px">Figures from Google Play on 24 December 2026. My summary of the listing, not the store page itself.</p>
+  </div></section>
+
+  <section class="app" id="tokenb"><div class="atop"><button data-go="home" aria-label="Back"><span class="ms">arrow_back</span></button><span>TokenB</span></div><div class="body">
+   <div class="store"><img src="https://play-lh.googleusercontent.com/HxsDKykSi9lluifI9SHQ0h4sSo-Na2Rzd52Ns-316bBWvOFZoZ_8EV48oADl6UMKgeEF4qZdWK_tK4m20t5n=w240-h480" alt="TokenB icon" referrerpolicy="no-referrer"><div><b>TokenB</b><span>Token 13 · Finance</span></div></div>
+   <p class="role">Android Engineer, one of three on the team. May 2025 to August 2026.</p>
+   <div class="kpis"><div><b>30→60+</b>MobSF security score</div><div><b>~99%</b>crash-free sessions</div><div><b>8+</b>screens moved to Compose</div></div>
+   <a class="btn filled wide" href="https://play.google.com/store/apps/details?id=net.token13.wallet" target="_blank" rel="noopener"><span class="ms">shop</span>View on Google Play</a>
+   <div class="pics" id="tpics" tabindex="0" role="region" aria-label="TokenB store screenshots"></div>
+   <div id="tlist"></div>
+   <button class="btn tonal wide" data-go="wallet"><span class="ms">lock</span>Try a small version of the PIN lock</button>
+   <p class="mute" style="font-size:13px;margin-top:12px">Scores are approximate. The security score is from MobSF scans; crash-free sessions are from Firebase Crashlytics.</p>
+  </div></section>
+
+  <section class="app" id="chat"><div class="atop"><button data-go="home" aria-label="Back"><span class="ms">arrow_back</span></button><span>Ask about Hitham</span></div>
+   <div class="msgs" id="msgs"></div><div class="chips" id="chips"></div>
+  </section>
+
+  <section class="app" id="tracker">
+   <div class="shot"><img id="shot" alt=""><button class="into" id="into"></button><img class="nav" id="shotnav" alt="">
+    <div class="tabs" id="tabs"></div></div>
+  </section>
+
+  <section class="app" id="speed"><div class="atop"><button data-go="home" aria-label="Back"><span class="ms">arrow_back</span></button><span>Speed</span></div><div class="body">
+   <h4>Same site, before and after</h4><p class="mute">Lab measurements from the GLEAC website overhaul. Before is set to 100.</p>
+   <div class="card" id="race"></div><button class="btn tonal wide" id="again"><span class="ms">replay</span>Run it again</button>
+  </div></section>
+
+  <section class="app" id="style"><div class="atop"><button data-go="home" aria-label="Back"><span class="ms">arrow_back</span></button><span>Wallpaper &amp; style</span></div><div class="body">
+   <p class="mute">Pick a wallpaper. The phone and this whole site take their colours from it.</p>
+   <div class="walls" id="walls"></div>
+   <div class="card"><b>Current colours</b><div class="sw" id="sw"></div></div>
+  </div></section>
+
+  <section class="app" id="about"><div class="atop"><button data-go="home" aria-label="Back"><span class="ms">arrow_back</span></button><span>About</span></div><div class="body">
+   <img class="aboutme" src="img/me.jpg" alt="Hitham Elbasheir"><h4>Hitham Elbasheir</h4><p class="mute">Software engineer, Android and mobile. Dubai.</p>
+   <div class="list tl" id="jobs"></div>
+   <div class="list">
+    <div class="li"><span class="ms">school</span><div><b>B.S. Software Engineering</b><span>Mashreq University, Khartoum. Third in class, 2021.</span></div></div>
+    <div class="li"><span class="ms">translate</span><div><b>Arabic, English, Spanish</b><span>Native, professional, B1</span></div></div>
+    <a class="li" href="https://leetcode.com/hithamalbasheir/" target="_blank" rel="noopener"><span class="ms">code</span><div><b>LeetCode</b><span>Where I keep my algorithms practice going</span></div></a>
+   </div>
+  </div></section>
+
+  <section class="app" id="contact"><div class="atop"><button data-go="home" aria-label="Back"><span class="ms">arrow_back</span></button><span>Contact</span></div><div class="body">
+   <h4>Say hello</h4><p class="mute">A short call is the quickest way to talk.</p>
+   <div class="list">
+    <button class="li" data-cal><span class="ms">event</span><div><b>Book 15 minutes</b><span>Pick a time that suits you</span></div></button>
+    <a class="li" href="https://www.linkedin.com/in/hitham-elbasheir" target="_blank" rel="noopener"><span class="ms">person</span><div><b>LinkedIn</b><span>hitham-elbasheir</span></div></a>
+    <a class="li" href="https://github.com/hithamalbasheir" target="_blank" rel="noopener"><span class="ms">code_blocks</span><div><b>GitHub</b><span>hithamalbasheir</span></div></a>
+    <a class="li" href="cv/Hitham_Elbasheir_CV.pdf" download><span class="ms">download</span><div><b>Download my CV</b><span>PDF, one page</span></div></a>
+   </div>
+  </div></section>
+
+  <button class="pill" id="pill" aria-label="Go to the home screen"></button>
+ </div>
+</div>
+</div></main>
+
+<section class="band" id="work"><div>
+ <h2>Selected work</h2>
+ <p class="lede">Four things I built, with the reason behind each one. Every card opens a working piece of it on the phone above.</p>
+ <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" id="stack"><div>
+ <h2>What I work with</h2>
+ <p class="lede">Tap any tool to see where I used it.</p>
+ <div class="groups" id="groups"></div>
+ <p id="used" role="status"></p>
+</div></section>
+
+<section class="band" id="projects"><div>
+ <h2>Side projects, 2020 to now</h2>
+ <p class="lede">Not all of them shipped. The one I kept going is the one I use every day.</p>
+ <div class="plist" id="plist"></div>
+</div></section>
+
+<section class="band" id="career"><div>
+ <h2>Where I've been</h2>
+ <p class="lede">Three companies in Dubai, after two internships in Khartoum in 2021.</p>
+ <div class="line" id="line"></div>
+</div></section>
+
+<section class="band" id="hello"><div>
+ <div class="cta"><div><h2>Want to talk?</h2><p id="ctap">Book 15 minutes with me, or take my CV with you.</p></div>
+  <div class="row"><button class="btn filled" data-cal><span class="ms">event</span>Book 15 minutes</button><a class="btn outlined" href="cv/Hitham_Elbasheir_CV.pdf" download><span class="ms">download</span>Download CV</a><a class="btn outlined" href="https://www.linkedin.com/in/hitham-elbasheir" target="_blank" rel="noopener">LinkedIn</a><a class="btn outlined" href="https://github.com/hithamalbasheir" target="_blank" rel="noopener">GitHub</a></div>
+ </div>
+</div></section>
+<footer>Colours generated with Google's Material color library.</footer>
+
+<button class="fab" data-cal><span class="ms">event</span><span>Book a call</span></button>
+
+<script>
+{
+/* Your booking link. Leave empty to hide every "Book" button. */
+const CAL='https://cal.com/hitham-basheir-kzpbwz/talk-with-hitham',CAL_LINK='hitham-basheir-kzpbwz/talk-with-hitham',CAL_NS='talk-with-hitham';
+
+const $=i=>document.getElementById(i);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const PL='https://play-lh.googleusercontent.com/';
+const calAttrs=()=>document.querySelectorAll('[data-cal]').forEach(a=>{if(!CAL){a.hidden=true;return}a.hidden=false;a.dataset.calLink=CAL_LINK;a.dataset.calNamespace=CAL_NS;a.dataset.calConfig='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'});
+calAttrs();
+/* cal.com opens its booking window on click; if it can't load, open the booking page instead */
+let calOk=false,calFail=false;
+const calOpen=()=>window.open(CAL,'_blank','noopener');
+addEventListener('load',()=>{try{const ns=Cal.ns[CAL_NS];ns('on',{action:'linkReady',callback:()=>{calOk=true}});ns('on',{action:'linkFailed',callback:()=>{calFail=true;document.querySelector('cal-modal-box')?.remove();document.body.style.overflow='';calOpen()}})}catch(x){}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cal]');if(!b||!CAL)return;if(calFail||!window.Cal?.loaded){e.stopImmediatePropagation();calOpen();return}setTimeout(()=>{if(!document.querySelector('cal-modal-box'))calOpen()},2500)},true);
+/* the floating button appears once the hero, which has its own Book button, scrolls away */
+const fab=document.querySelector('.fab');new IntersectionObserver(es=>fab.classList.toggle('away',es[0].isIntersecting),{threshold:.15}).observe(document.querySelector('.hero'));
+if(!CAL)$('ctap').textContent='Take my CV with you, or find me on LinkedIn.';
+
+/* wallpaper drawn from the scheme's own tones */
+const art=(id,k)=>`<defs><linearGradient id="s${id}" x1="0" y1="0" x2="0" y2="1"><stop style="stop-color:var(--w1-${k},var(--md-w1))"/><stop offset="1" style="stop-color:var(--w2-${k},var(--md-w2))"/></linearGradient></defs>
+<rect width="368" height="778" fill="url(#s${id})"/><circle cx="272" cy="228" r="46" style="fill:var(--w3-${k},var(--md-w3))"/>
+<path d="M0 300C70 268 120 292 190 278S310 262 368 284V778H0Z" style="fill:var(--w4-${k},var(--md-w4))"/>
+<path d="M0 338C90 300 170 338 240 318S330 306 368 316V778H0Z" style="fill:var(--w5-${k},var(--md-w5))"/>
+<path d="M-10 352C50 372 74 420 128 462S196 560 190 778H-10V640C40 560 10 470-10 430Z" style="fill:var(--w6-${k},var(--md-w6))"/>
+<path d="M378 340C318 366 306 420 246 458S188 560 190 778H378V600C330 560 350 470 378 424Z" style="fill:var(--w7-${k},var(--md-w7))"/>
+<path d="M190 545C178 600 204 650 186 700S194 750 190 778" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+<path d="M0 640C60 610 130 660 190 648S320 640 368 664V778H0Z" style="fill:var(--w8-${k},var(--md-w8))" fill-opacity=".75"/>`;
+$('wall').innerHTML=art('main','x');
+
+const APPS=[['tokenb','TokenB','currency_bitcoin'],['gochat','GoChat','chat'],['tracker','Job Tracker','work'],['wallet','PIN lock','lock'],['chat','Ask me','forum'],['speed','Speed','speed'],['about','About','person'],['contact','Contact','mail']];
+const ROUTES=[...APPS.map(a=>a[0]),'style'];
+const SECTIONS=['work','stack','projects','career','hello'];
+$('grid').innerHTML=APPS.map(a=>`<button class="ico" data-go="${a[0]}"><b><span class="ms fill">${a[2]}</span></b>${a[1]}</button>`).join('');
+
+const links=`<div class="row"><button class="btn filled" data-cal><span class="ms">event</span>Book 15 minutes</button><a class="btn tonal" href="cv/Hitham_Elbasheir_CV.pdf" download><span class="ms">download</span>Download CV</a><a class="btn outlined" href="https://github.com/hithamalbasheir" target="_blank" rel="noopener">GitHub</a><a class="btn outlined" href="https://www.linkedin.com/in/hitham-elbasheir" target="_blank" rel="noopener">LinkedIn</a></div>`;
+const back='<div class="row"><button class="btn outlined" data-go="home"><span class="ms">arrow_back</span>All apps</button></div>';
+const NOTES={
+ home:`<div class="me"><img src="img/me.jpg" alt="Hitham Elbasheir"><span>Software Engineer<small>Android and mobile, Dubai</small></span></div><h1 class="d">Hitham Elbasheir builds mobile apps. Try some.</h1><p>I work in Kotlin, Jetpack Compose and Flutter, with web work alongside. I've built wallet security, messaging features and an offline-first app of my own.</p><p>This phone works. Each app on it is a small piece of something I built.</p><div class="bigs"><button class="big" data-go="gochat"><strong>10M+</strong><span>downloads for GoChat, the messenger I worked on at Etisalat. <u>See GoChat</u></span></button><button class="big" data-go="tokenb"><strong>30→60+</strong><span>TokenB\'s security score after I hardened the crypto wallet. <u>See TokenB</u></span></button></div>${links}`,
+ tokenb:`<h2>I took a crypto wallet's security score from about 30 to 60+</h2><p>TokenB is a multi-chain wallet for Bitcoin, Ethereum, EVM chains and TRON, still on Google Play. I was one of three Android engineers and took on a larger role, across security, money movement, data and UI.</p><ul><li>Every signature and private-key operation passes through the security layer I built.</li><li>About 99% of sessions were crash-free in Firebase Crashlytics.</li><li>I owned red packets end to end, built offline sync and the transfer flows, moved 8+ screens to Compose and reviewed my teammates' code.</li></ul><div class="row"><a class="btn filled" href="https://play.google.com/store/apps/details?id=net.token13.wallet" target="_blank" rel="noopener"><span class="ms">shop</span>TokenB on Google Play</a></div>${back}<p class="fine">Scores are approximate. Download numbers are left out on purpose.</p>`,
+ wallet:`<h2>A PIN that locks the key, not just the screen</h2><p>A small version of the lock I built for TokenB. Your PIN derives an encryption key with PBKDF2, and that key encrypts a stand-in wallet key with AES-GCM, all in your browser. A wrong PIN can't decrypt it.</p><p>TokenB's real layer adds biometric unlock through the Android Keystore, auto-lock and password change.</p><div class="row"><button class="btn filled" data-go="tokenb"><span class="ms">currency_bitcoin</span>Everything I built in TokenB</button></div>${back}<p class="fine">A sketch made for this site with play money. It is not the real app or its design.</p>`,
+ gochat:`<h2>10M+ downloads for the messenger I helped build</h2><p>I worked on GoChat, Etisalat's super app in the UAE, from May 2022 to December 2023, on a team of about six Android engineers.</p><ul><li>Built its ChatGPT tile, an assistant inside the messenger with a higher quota for VIP members.</li><li>Found out why analytics events were going missing and rebuilt the pipeline.</li><li>Shipped features and crash fixes in WebRTC chat and calling.</li></ul>${back}<p class="fine">The download count is GoChat's total on Google Play and belongs to the whole team.</p>`,
+ chat:`<h2>Ask what you'd ask in an interview</h2><p>Short answers to the questions I hear most. The chat is a nod to GoChat, where I built the ChatGPT tile.</p>${back}`,
+ tracker:`<h2>An app I use every day, and it works offline</h2><p>Job Tracker is my own Kotlin Multiplatform app for Android, iOS and desktop, with one shared Compose interface. It isn't launched yet.</p><ul><li>Screens read only the local database. Actions apply at once and wait in an outbox until the server is back.</li><li>Covered by unit, contract, UI and end-to-end tests.</li><li>Its demo mode runs the whole app on invented data.</li></ul><div class="row"><a class="btn filled" href="https://github.com/hithamalbasheir/job-tracker-kmp" target="_blank" rel="noopener"><span class="ms">code</span>Read the code</a></div>${back}<p class="fine">These are real screens from the demo. Tap the tabs, or tap a job to go deeper.</p>`,
+ speed:`<h2>87% less time blocked on the main thread</h2><p>At GLEAC I led a performance overhaul of the company's Next.js site, moving third-party scripts into web workers with Partytown.</p><ul><li>Lighthouse score up 47%, initial load 44% faster.</li><li>Got the Flutter app through mandatory store updates on Google Play and the App Store.</li><li>Built a proof of concept for UNICEF's YOMA platform that helped drive traffic to its courses page.</li></ul><div class="row"><a class="btn tonal" href="https://web.archive.org/web/2024/https://www.gleac.com/" target="_blank" rel="noopener"><span class="ms">history</span>The GLEAC site in 2024</a><a class="btn outlined" href="https://yoma.world/" target="_blank" rel="noopener">YOMA</a></div>${back}<p class="fine">gleac.com now points to a different site, so the first link opens the Internet Archive's copy from 2024.</p>`,
+ style:`<h2>Material You, for real</h2><p>Android 12 and later take an app's colours from your wallpaper. This site does the same. Each wallpaper's colour runs through Google's Material color library, and every surface, button and chip on the page follows.</p>${back}`,
+ about:`<h2>From Khartoum, where two rivers meet, to Dubai</h2><p>The first wallpaper is the confluence at Khartoum, where the Blue Nile and the White Nile run side by side before they mix. I studied software engineering there.</p>${links}`,
+ contact:`<h2>Building something people carry in their pocket?</h2><p>I'd like to hear about it.</p>${links}`
+};
+
+const tick=()=>{const n=new Date(),t=n.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});$('t1').textContent=$('t2').textContent=t;$('d').textContent=n.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+' · Dubai'};
+tick();setInterval(tick,5000);
+
+const route=()=>{
+ const id=location.hash.slice(1);if(SECTIONS.includes(id))return;
+ const on=ROUTES.includes(id)?id:'home';
+ document.querySelectorAll('.app').forEach(e=>e.classList.toggle('on',e.id===on));
+ document.querySelector('.home').inert=on!=='home';
+ $('sbar').classList.toggle('on',on!=='home');$('pill').classList.toggle('on',on!=='home');
+ document.body.classList.toggle('start',on==='home');
+ $('note').innerHTML=NOTES[on];calAttrs();
+ if(on==='speed')race();
+ if(on==='wallet'&&!W.open)wallet();
+};
+const go=id=>{location.hash=id==='home'?'':id};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+$('pill').onclick=()=>go('home');
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')go('home');
+ if(location.hash==='#wallet'&&!W.open&&!e.metaKey&&!e.ctrlKey){if(/^\d$/.test(e.key))key(e.key);if(e.key==='Backspace')key('del')}
+});
+
+/* Wallet: the PIN really derives an AES key on https or localhost */
+const W={pin:'',box:null,open:false,busy:false,bal:120,real:!!(self.crypto&&crypto.subtle),msg:''};
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const derive=async(pin,salt)=>crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:200000,hash:'SHA-256'},await crypto.subtle.importKey('raw',new TextEncoder().encode(pin),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+const seal=async pin=>{
+ if(!W.real){W.box={pin};return}
+ const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+ W.box={salt,iv,data:await crypto.subtle.encrypt({name:'AES-GCM',iv},await derive(pin,salt),new TextEncoder().encode('demo wallet key'))};
+};
+const unseal=async pin=>{
+ if(!W.real)return W.box.pin===pin;
+ try{await crypto.subtle.decrypt({name:'AES-GCM',iv:W.box.iv},await derive(pin,W.box.salt),W.box.data);return true}catch{return false}
+};
+const wallet=()=>{
+ $('wbody').innerHTML=`<h4>${W.box?'Unlock your wallet':'Choose a 4-digit PIN'}</h4><p class="mute" role="status">${W.msg||(W.box?'Try a wrong one first.':'Make one up. It never leaves this page.')}</p>`+
+ (W.box?`<div class="log">${W.real?'stored key, encrypted: '+hex(W.box.data):'Open this page over https to see the real encrypted key. This is a simplified lock.'}</div>`:'')+
+ `<div class="dots">${[0,1,2,3].map(i=>`<i class="${i<W.pin.length?'f':''}"></i>`).join('')}</div><div class="keys">${[1,2,3,4,5,6,7,8,9,'',0,'del'].map(k=>k===''?'<span></span>':`<button data-k="${k}" class="${k==='del'?'t':''}" aria-label="${k==='del'?'Delete':k}">${k==='del'?'<span class="ms">backspace</span>':k}</button>`).join('')}</div>`;
+};
+const key=async k=>{
+ if(W.busy)return;
+ if(k==='del')W.pin=W.pin.slice(0,-1);else W.pin+=k;
+ wallet();
+ if(W.pin.length<4)return;
+ W.busy=true;const pin=W.pin;let bad=false;
+ if(!W.box){await seal(pin);W.msg='Key locked. The PIN itself was not saved. Enter it to unlock.'}
+ else if(await unseal(pin)){W.open=true;W.msg=''}
+ else{bad=true;W.msg=W.real?'Wrong PIN, so the key would not decrypt.':'Wrong PIN.'}
+ W.pin='';W.busy=false;
+ if(W.open)inside();else{wallet();if(bad)document.querySelector('.dots').classList.add('shake')}
+};
+const BUILT=[['lock','The security layer','PIN-based key encryption, biometric unlock, auto-lock. You just used a small version of it.'],['redeem','Red packets','Crypto sent as a gift and claimed from another wallet, end to end.'],['cloud_sync','Offline sync','Wallets, balances, favourite tokens and history, synced when the connection returns.'],['swap_horiz','Transfers','EVM and Bitcoin, with fee estimation and transaction history.'],['shield','Security hardening','MobSF score from about 30 to above 60.'],['dashboard','Compose migration','8+ screens moved from Views to Jetpack Compose.']];
+const TB_GROUPS=[
+ ['Security',[['lock','The security layer','PIN-based key encryption, biometric unlock through the Android Keystore, auto-lock and password change. It gates every signing and private-key operation.'],['shield','Hardening','Fixed MobSF findings until the score rose from about 30 to above 60, ahead of Trust Wallet in our comparison.']]],
+ ['Moving money',[['swap_horiz','Transfers','EVM and Bitcoin, with gas and fee estimation, transaction sync and history.'],['redeem','Red packets','Crypto sent as a gift and claimed from another wallet. I owned it end to end, custom animations included.'],['account_balance_wallet','Multi-wallet','Several wallets in one app.'],['qr_code_scanner','QR codes','Scan, generate and share wallet addresses.'],['link','WalletConnect','Fixed issues in its dApp sessions.']]],
+ ['Data',[['cloud_sync','Offline sync','Wallets and accounts across networks, token balances, favourite tokens and transaction history, cached and synced when the connection returns.']]],
+ ['UI and team',[['dashboard','Compose migration','Ported 8+ screens from Views to Jetpack Compose in the team\'s revamp, with near-zero crashes after launch.'],['palette','Theming and UX','Worked with designers and stakeholders on the app\'s theme and flows.'],['rate_review','Code reviews','Regular reviews of my teammates\' pull requests.']]]
+];
+$('tlist').innerHTML=TB_GROUPS.map(g=>`<div class="sec">${g[0]}</div><div class="list">${g[1].map(b=>`<div class="li"><span class="ms">${b[0]}</span><div><b>${b[1]}</b><span>${b[2]}</span></div></div>`).join('')}</div>`).join('');
+const T13=['hNdeL3Q3799tKbj553qnDB2IV_86PvGuIMbitlcARi_65fqEa6VXRhWo1_QN6wljK3sayGy_Xl1FBuOIVPEO','rvR3MsUMhgO9jDtuwLeRLyrQyl3gR9WLMxw1KUZHJ3lxgrvA1bDMr-DSQzCQs4F-lfv7rhywzDA8M28ysjAMAw','Ds4NUtdW234Xnjsbb7uy-iWC-Cqbav1hMB3J7q49ZpbvgzCQCXwZoPDM0p3j202q4X7MYQfKFX6crGWUPh1oUQ','k5XiKTM6qx3o56DTtPWCz_k3J5u8vRezaMALBY_T_SRkO8luvkwz2LcUkClsL-NQ6IIOgUHK5H_9HsGp-KjxOw'];
+const inside=()=>{
+ $('wbody').innerHTML=`<div class="balc"><small>Play money</small><div class="bal">${W.bal} coins</div></div>
+ <p style="margin:4px 0 4px">Someone sent you a red packet.</p><button class="packet" id="packet"><span class="seal">Open</span><span class="in">For you</span></button>
+ <p class="mute" id="pk" role="status" style="text-align:center">Tap it to claim.</p>
+ <button class="btn filled wide" data-go="tokenb" style="margin:6px 0 10px"><span class="ms">currency_bitcoin</span>See everything I built in TokenB</button>
+ <button class="btn outlined wide" id="lock"><span class="ms">lock</span>Lock wallet</button>`;
+
+ $('packet').onclick=()=>{const p=$('packet');if(p.classList.contains('open'))return;p.classList.add('open');const n=8+Math.floor(Math.random()*80);W.bal+=n;p.querySelector('.in').textContent='+'+n;p.querySelector('.seal').textContent='Yours';document.querySelector('.bal').textContent=W.bal+' coins';$('pk').textContent='Claimed.'};
+ $('lock').onclick=()=>{W.open=false;W.msg='';wallet()};
+};
+$('tpics').innerHTML=T13.map((x,i)=>`<img src="${PL}${x}=w1052-h592" alt="TokenB store screenshot ${i+1}" referrerpolicy="no-referrer">`).join('');
+$('wbody').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)key(b.dataset.k)});
+
+/* GoChat */
+const G=['CGN-QBkM1iROJcuFFmd-80sAw8qp8ZvfQiJJ9muDt3PWeWfHawPlE9Cs8eD1scB_UedFrHHro8O_6pvmqfN0','_KmYCQoOmngZZnX0ImWzh22jMopzzXy5L0F_6J375AYMy04WUkSa9y8s3pr11p7dlERpIniYzABiOM9sw40y1Q','-W-paZtbom4qA5LZQtvd_wcuGR_mo0zdTJ7SN5DA9lfnOUQQ5Ka3E2YLuAtOpaDb6yG_wiLp397iZAxs3MeB','CIBcv_czIkxqyN5lsYroD-MDLAcfmH4XImmKBhj4jK6KxGS2hrDGnASh4McFh2gGhc2sg6iRtNrn2QIJct94','Te3vhlUf9dHa8rBcAre_CYGuLLQrUC1Ut62Qi435ChCJQMqoad6TVNZiTFQZgPFh-HJtFmAqPWdh1BtPKFN4cw'];
+$('gpics').innerHTML=G.map((x,i)=>`<img src="${PL}${x}=w1052-h592" alt="GoChat store screenshot ${i+1}" referrerpolicy="no-referrer">`).join('');
+$('glist').innerHTML=[['smart_toy','The ChatGPT tile','An assistant inside the messenger, with a higher quota for VIP members'],['palette','VIP features','Paid app-icon packs and app-wide theming'],['monitoring','Analytics pipeline','Found why events went missing and rebuilt it'],['call','Chat and calling','Features and crash fixes in WebRTC chat and VoIP'],['campaign','Ads','AdMob and InMobi']].map(b=>`<div class="li"><span class="ms">${b[0]}</span><div><b>${b[1]}</b><span>${b[2]}</span></div></div>`).join('');
+
+/* Chat */
+const QA=[
+ ['What are you best at?','Android: Kotlin, Jetpack Compose, and the parts people only notice when they break, like security, offline sync and performance.'],
+ ['What was the hardest part of the wallet?','Its security layer guarded every private-key operation, so it had to be right each time. I built the PIN encryption, biometrics and auto-lock.'],
+ ['Have you shipped AI features?','Yes. I built the ChatGPT tile in GoChat. The app talks to GoChat\'s backend, which calls OpenAI, and VIP members get a higher quota.'],
+ ['Only Android?','Mostly, not only. I\'ve shipped a Flutter app to both stores, sped up a Next.js site, and my Job Tracker shares one Kotlin codebase across Android, iOS and desktop.'],
+ ['Can we talk?','Yes, gladly. The Contact app has my links and my CV.']
+];
+let left=QA.map((_,i)=>i);
+const say=(t,me)=>{const d=document.createElement('div');d.className='m'+(me?' me':'');d.textContent=t;$('msgs').append(d);$('msgs').scrollTop=1e6};
+const chips=()=>$('chips').innerHTML=left.length?left.slice(0,3).map(i=>`<button data-q="${i}">${QA[i][0]}</button>`).join(''):'<button data-go="contact">Open Contact</button>';
+say('Hi! Pick a question.');chips();
+$('chips').onclick=e=>{const b=e.target.closest('[data-q]');if(!b)return;const i=+b.dataset.q;left=left.filter(x=>x!==i);say(QA[i][0],true);chips();setTimeout(()=>say(QA[i][1]),450)};
+
+/* Job Tracker: real demo screenshots */
+const S={today:['1-today','Today: what needs you'],jobs:['2-jobs','Jobs inbox with fit and trust scores'],job:['3-job','A job page with its next step'],email:['4-email','Email preview'],apps:['5-applications','Applications by stage'],you:['6-you','Profile and settings']};
+const next={today:'job',jobs:'job',job:'email',email:'today',apps:'job',you:'today'};
+const show=k=>{$('shot').src=`img/${S[k][0]}.jpg`;$('shot').alt=S[k][1];$('into').setAttribute('aria-label','Open: '+S[next[k]][1]);$('into').onclick=()=>show(next[k]);
+ const tab=!['job','email'].includes(k);$('shotnav').hidden=!tab;if(tab)$('shotnav').src=$('shot').src;$('tabs').style.display=tab?'':'none';$('into').style.bottom=tab?'':'0'};
+$('tabs').innerHTML=[['today','Today'],['jobs','Jobs'],['apps','Applications'],['you','You']].map(t=>`<button data-s="${t[0]}" aria-label="${t[1]}"></button>`).join('');
+$('tabs').onclick=e=>{const b=e.target.closest('[data-s]');if(b)show(b.dataset.s)};
+show('today');
+
+/* Speed */
+const R=[['Main thread blocked',13,'87% less'],['Initial load',56,'44% faster'],['Speed Index',64,'36% faster']];
+$('race').innerHTML=R.map(r=>`<div class="lane"><b>${r[0]}<span>${r[2]}</span></b><div class="tr" style="--w:100%;--n:100"><i></i></div><div class="tr a" style="--w:${r[1]}%;--n:${r[1]}"><i></i></div></div>`).join('')+'<p class="mute" style="margin:0">Grey is before, coloured is after.</p>';
+const race=()=>{const c=$('race');c.classList.remove('go');void c.offsetWidth;c.classList.add('go')};
+$('again').onclick=race;
+
+/* Style: wallpaper picker */
+const drawWalls=k=>{
+ $('walls').innerHTML=Object.keys(WALLS).map(w=>{const c=SCHEMES[w].light;const v=['w1','w2','w3','w4','w5','w6','w7','w8'].map(n=>`--${n}-${w}:${c[n]}`).join(';');
+  return `<button aria-pressed="${w===k}" data-wall="${w}" style="${v}"><svg viewBox="0 0 368 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art(w,w)}</svg>${WALLS[w]}</button>`}).join('');
+ $('sw').innerHTML=['primary','secondary','tertiary','primary-container','surface-container-highest'].map(n=>`<i title="${n}" style="background:var(--md-${n})"></i>`).join('');
+};
+$('walls').onclick=e=>{const b=e.target.closest('[data-wall]');if(!b)return;try{localStorage.setItem('wall',b.dataset.wall)}catch(x){}drawWalls(paint(b.dataset.wall))};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>paint());
+new MutationObserver(()=>paint()).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+drawWalls(paint());
+
+/* About */
+$('jobs').innerHTML=[
+ ['work','Android Engineer, Token13','May 2025 to Aug 2026'],
+ ['self_improvement','Career break','Health recovery and algorithms practice, Sep 2024 to May 2025'],
+ ['work','Full Stack Developer, GLEAC','Dec 2023 to Sep 2024'],
+ ['work','Android Developer, Etisalat via Vianeos','May 2022 to Dec 2023'],
+ ['school','Android internships','Lemon and Syber Group, Khartoum, 2021']
+].map(j=>`<div class="li"><span class="ms">${j[0]}</span><div><b>${j[1]}</b><span>${j[2]}</span></div></div>`).join('');
+
+/* Lower sections */
+const WORK=[
+ {id:'gochat',app:'gochat',pic:'g',art:`<img class="app-ico" src="https://play-lh.googleusercontent.com/6i4x94BZrqpFk5752a2A2fxZ9WTnYMQNLnCS_pLMA2X3S49-iViZgeERT12BUJxDnnVkC6JqvcpkbphlVQIRoN0=w240-h480" alt="" referrerpolicy="no-referrer"><strong>10M+</strong>`,name:'GoChat',meta:'Etisalat, via Vianeos · 2022 to 2023',
+  text:'Features and fixes in the WebRTC chat and calling of the UAE telecom\'s super app, plus its ChatGPT tile and VIP features.',
+  why:'The app asks GoChat\'s own backend, which calls OpenAI, so the server decides each member\'s quota.',
+  tags:['Kotlin','WebRTC','Firebase','RxJava','Android Profiler','LeakCanary','AdMob'],store:'https://play.google.com/store/apps/details?id=net.gochat.app'},
+ {id:'wallet',app:'tokenb',pic:'w',art:`<img class="app-ico" src="${PL}HxsDKykSi9lluifI9SHQ0h4sSo-Na2Rzd52Ns-316bBWvOFZoZ_8EV48oADl6UMKgeEF4qZdWK_tK4m20t5n=w240-h480" alt="" referrerpolicy="no-referrer"><span class="pk"></span>`,name:'TokenB crypto wallet',meta:'Token13 · 2025 to 2026',
+  text:'Security score from about 30 to 60+, about 99% crash-free sessions, red packets end to end, offline sync, transfers and 8+ screens moved to Compose.',
+  why:'The PIN encrypts the key itself, and every signature goes through it, so an unlocked phone alone can\'t move funds.',
+  tags:['Kotlin','Jetpack Compose','Coroutines and Flow','Room','Android Keystore','BiometricPrompt','MobSF','EVM','Bitcoin'],store:'https://play.google.com/store/apps/details?id=net.token13.wallet'},
+ {id:'tracker',app:'tracker',pic:'t',art:`<img src="img/2-jobs.jpg" alt="">`,name:'Job Tracker',meta:'My own app',state:'Not launched yet, used every day',
+  text:'A Kotlin Multiplatform job-search app for Android, iOS and desktop, with one shared Compose interface over my own server.',
+  why:'Screens read only the local database, so the app works with no signal and catches up later.',
+  tags:['Kotlin Multiplatform','Compose Multiplatform','Room','Paging 3','Ktor','WorkManager','FastAPI'],code:'https://github.com/hithamalbasheir/job-tracker-kmp'},
+ {id:'speed',app:'speed',pic:'s',art:`<div class="bars"><i></i><i></i></div>`,name:'A faster website',meta:'GLEAC · 2023 to 2024',
+  text:'A performance overhaul of the company\'s Next.js site, the Flutter app\'s mandatory store updates, and a UNICEF YOMA proof of concept.',
+  why:'Partytown runs third-party scripts in web workers, which takes them off the main thread.',
+  tags:['Next.js','Partytown','Flutter','.NET','React'],site:'https://web.archive.org/web/2024/https://www.gleac.com/'}
+];
+const SIDE=[
+ {id:'3amil',yr:'2020',name:'3amil',text:'An Android app for finding nearby electricians, plumbers and other gig workers, over a Django REST backend.',st:['pending','Unfinished'],tags:['Java','Retrofit','Django REST'],link:'https://github.com/hithamalbasheir/3amil'},
+ {id:'hema',yr:'2021',name:'Hema',text:'A news app built to show clean architecture: MVVM, Hilt, RxJava, Retrofit and an offline Room cache.',st:['assignment','Interview task'],tags:['Kotlin','Hilt','RxJava','Room','Retrofit'],link:'https://github.com/hithamalbasheir/Hema'},
+ {id:'voice',yr:'2021',name:'Code By Voice',text:'My graduation project: coding by speaking, built on a fork of an open-source voice project, with commands I added.',st:['school','Graduation project'],tags:['React','Node.js'],link:'https://github.com/hithamalbasheir/codeByVoice'},
+ {id:'ideas',yr:'2025',name:'Idea Manager',text:'A list app for ideas and tasks, with a Room database behind it.',st:['pause_circle','Stopped early'],tags:['Kotlin','Room'],link:'https://github.com/hithamalbasheir/idea-manager'},
+ {id:'qreate',yr:'2026',name:'Qreate',text:'A QR code maker whose codes take on the colours and icon of whatever they point to.',st:['draft','Planned, not built'],tags:[]},
+ {id:'jt',yr:'2026',name:'Job Tracker',text:'The one that stuck. Kotlin Multiplatform, offline-first, tested at every layer, and in my pocket every day.',st:['autorenew','In progress'],tags:['Kotlin','Kotlin Multiplatform','Compose Multiplatform','Room','Paging 3','Ktor','WorkManager','FastAPI'],link:'https://github.com/hithamalbasheir/job-tracker-kmp',now:1}
+];
+const GROUPS=[
+ ['Android',['Kotlin','Jetpack Compose','Coroutines and Flow','Room','Hilt','RxJava','Retrofit','WorkManager','Paging 3','Firebase','AdMob']],
+ ['Security and real time',['Android Keystore','BiometricPrompt','MobSF','WebRTC','EVM','Bitcoin']],
+ ['Cross-platform and web',['Kotlin Multiplatform','Compose Multiplatform','Flutter','Next.js','Partytown','React','Node.js']],
+ ['Servers and tools',['Ktor','FastAPI','Django REST','.NET','Java','Android Profiler','LeakCanary']]
+];
+$('cards').innerHTML=WORK.map(w=>`<article class="wk" id="w-${w.id}"><div class="pic ${w.pic}">${w.art}</div>${w.state?`<span class="state"><span class="ms">schedule</span>${w.state}</span>`:''}<h3>${w.name}</h3><p class="meta">${w.meta}</p><p>${w.text}</p><p class="why"><span class="ms">lightbulb</span><span>${w.why}</span></p><div class="tags">${w.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+ <div class="row"><button class="btn tonal" data-try="${w.app}"><span class="ms">smartphone</span>Try it</button>${w.store?`<a class="btn text" href="${w.store}" target="_blank" rel="noopener">Google Play</a>`:''}${w.code?`<a class="btn text" href="${w.code}" target="_blank" rel="noopener">Code</a>`:''}${w.site?`<a class="btn text" href="${w.site}" target="_blank" rel="noopener">Site in 2024</a>`:''}</div></article>`).join('');
+$('plist').innerHTML=SIDE.map(p=>`<article class="pr${p.now?' now':''}" id="p-${p.id}"><div class="yr">${p.yr}</div><div><h3>${p.name}</h3><p>${p.text}</p>${p.link?`<p><a href="${p.link}" target="_blank" rel="noopener">See the code</a></p>`:''}</div><span class="st"><span class="ms">${p.st[0]}</span>${p.st[1]}</span></article>`).join('');
+$('groups').innerHTML=GROUPS.map(g=>`<div><h3>${g[0]}</h3><div class="chipset">${g[1].map(t=>`<button aria-pressed="false" data-t="${esc(t)}"><span class="ms">check</span>${esc(t)}</button>`).join('')}</div></div>`).join('');
+let pick='';
+const where=t=>[...WORK.filter(w=>w.tags.includes(t)).map(w=>['w-'+w.id,w.name]),...SIDE.filter(p=>p.tags.includes(t)&&!(p.id==='jt'&&WORK[2].tags.includes(t))).map(p=>['p-'+p.id,p.name+' (side project)'])];
+$('groups').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;pick=pick===b.dataset.t?'':b.dataset.t;
+ document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===pick));
+ const hit=pick?where(pick):[],ids=hit.map(h=>h[0]);
+ if(pick&&ids.includes('w-tracker'))ids.push('p-jt');
+ document.querySelectorAll('.wk,.pr').forEach(el=>el.classList.toggle('dim',!!pick&&!ids.includes(el.id)));
+ $('used').innerHTML=pick?esc(pick)+': '+hit.map(h=>`<button data-jump="${h[0]}">${esc(h[1])}</button>`).join(', '):''};
+$('used').onclick=e=>{const b=e.target.closest('[data-jump]');if(b)$(b.dataset.jump).scrollIntoView({behavior:'smooth',block:'center'})};
+$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-try]');if(!b)return;go(b.dataset.try);setTimeout(()=>scrollTo({top:document.querySelector('.hero').getBoundingClientRect().top+scrollY-64,behavior:'smooth'}),30)});
+$('line').innerHTML=[
+ ['1 year 7 months','Android Developer','Etisalat, via Vianeos','May 2022 to Dec 2023'],
+ ['9 months','Full Stack Developer','GLEAC','Dec 2023 to Sep 2024'],
+ ['8 months','Career break','Health recovery and algorithms practice','Sep 2024 to May 2025'],
+ ['1 year 3 months','Android Engineer','Token13','May 2025 to Aug 2026']
+].map(j=>`<div><em>${j[0]}</em><b>${j[1]}</b><span>${j[2]}<br>${j[3]}</span></div>`).join('');
+
+addEventListener('hashchange',()=>{if(SECTIONS.includes(location.hash.slice(1)))return;route();if(innerWidth<=860)scrollTo({top:document.querySelector('.phone').getBoundingClientRect().top+scrollY-72})});
+route();
+}
+</script>
+<script>
+(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+Cal("init", "talk-with-hitham", {origin:"https://app.cal.com"});
+Cal.config = Cal.config || {};
+Cal.config.forwardQueryParams = true;
+Cal.ns["talk-with-hitham"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+</script>
+</body>
+</html>
