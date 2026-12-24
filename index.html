@@ -422,7 +422,7 @@ calAttrs();
 let calOk=false,calFail=false;
 const calOpen=()=>window.open(CAL,'_blank','noopener');
 addEventListener('load',()=>{try{const ns=Cal.ns[CAL_NS];ns('on',{action:'linkReady',callback:()=>{calOk=true}});ns('on',{action:'linkFailed',callback:()=>{calFail=true;document.querySelector('cal-modal-box')?.remove();document.body.style.overflow='';calOpen()}})}catch(x){}});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-cal]');if(!b||!CAL)return;if(calFail||!window.Cal?.loaded){e.stopImmediatePropagation();calOpen();return}setTimeout(()=>{if(!document.querySelector('cal-modal-box'))calOpen()},2500)},true);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cal]');if(!b||!CAL)return;if(calFail||!window.Cal?.loaded||innerWidth<700){e.stopImmediatePropagation();e.preventDefault();calOpen();return}setTimeout(()=>{if(!document.querySelector('cal-modal-box'))calOpen()},2500)},true);
 /* the floating button appears once the hero, which has its own Book button, scrolls away */
 const fab=document.querySelector('.fab');new IntersectionObserver(es=>fab.classList.toggle('away',es[0].isIntersecting),{threshold:.15}).observe(document.querySelector('.hero'));
 if(!CAL)$('ctap').textContent='Take my CV with you, or find me on LinkedIn.';
