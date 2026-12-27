@@ -387,6 +387,18 @@ button.li{width:100%;text-align:left}
  .pr{grid-template-columns:minmax(0,1fr);padding:18px 20px}.pr .st{justify-self:start}
  .fab span{display:none}.fab{padding:0 16px}
 }
+/* Material 3 type: display styles for headlines, numeral styles for figures.
+   Tracking near zero (Display Large is -0.25px), width widened rather than condensed for numerals, lining figures. */
+.d{font-weight:600;letter-spacing:-.004em;line-height:1.08;font-variation-settings:"opsz" 96,"wdth" 100}
+h2{letter-spacing:0;font-variation-settings:"opsz" 60,"wdth" 100}
+.big strong,.pic strong,.wd b,.kpis b,.psi-score b,.bal,.stats .hot b,.clock{font-variant-numeric:lining-nums proportional-nums;letter-spacing:.01em}
+.big strong{font-weight:700;line-height:1;font-variation-settings:"opsz" 144,"wdth" 112}
+.bigs .big strong{font-size:clamp(46px,5.6vw,76px)}
+.pic strong{font-weight:700;font-size:56px;font-variation-settings:"opsz" 144,"wdth" 112}
+.wd b,.kpis b{font-weight:650;font-variation-settings:"opsz" 40,"wdth" 105}
+.psi-score b{font-weight:500}
+.clock{letter-spacing:0;font-variation-settings:"opsz" 144,"wdth" 90}
+@media(max-width:480px){.bigs .big strong{font-size:64px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
